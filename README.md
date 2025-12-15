@@ -17,3 +17,8 @@ It automates Platform Engineer Processor which the list below:
 4. Infrastructure creation
 5. Application Deployment
 6. Endpoint configuration
+
+## Flask App
+Using sample code from here - https://www.geeksforgeeks.org/python/flask-creating-first-simple-application/
+### pip3 install -r requirements.txt
+### Application endpoint locally - http://127.0.0.1:5000/api/v1/details
