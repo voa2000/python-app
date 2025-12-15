@@ -20,5 +20,6 @@ It automates Platform Engineer Processor which the list below:
 
 ## Flask App
 Using sample code from here - https://www.geeksforgeeks.org/python/flask-creating-first-simple-application/
+APIs with JSON - https://flask.palletsprojects.com/en/stable/quickstart/
 ### pip3 install -r requirements.txt
 ### Application endpoint locally - http://127.0.0.1:5000/api/v1/details
