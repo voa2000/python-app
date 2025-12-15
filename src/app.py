@@ -1,11 +1,19 @@
-from flask import Flask
+from flask import Flask, jsonify
 
 app = Flask(__name__)
 
 @app.route('/api/v1/details')
 
 def details():
-    return '<h1>Hello World</h1>'
+    return jsonify({
+        "message": "hello world",
+        "version": "1.0.0",
+        "status": "running"
+    })
+
+@app.route('/api/v1/healthz')
+def healthz():
+    return jsonify({'status': 'running'}), 200
 
 if __name__ == '__main__':
     app.run()
